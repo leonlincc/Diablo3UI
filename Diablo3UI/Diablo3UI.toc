@@ -1,0 +1,36 @@
+## Interface: 30300
+## Title: Diablo3UI
+## Notes: Diablo 3 style orb HUD: health orb, shield orb, spell row and jewelry row.
+## Author: Diablo3UI
+## Version: 1.0.0
+## OptionalDeps: AzerothSurvivors, AzerothSurvivorsAPI
+## SavedVariables: Diablo3UI_DB
+
+Config.lua
+
+Locales\Locale.lua
+Locales\enUS.lua
+Locales\zhCN.lua
+Locales\zhTW.lua
+Locales\deDE.lua
+Locales\frFR.lua
+Locales\esES.lua
+Locales\ptBR.lua
+Locales\ruRU.lua
+Locales\itIT.lua
+Locales\plPL.lua
+Locales\trTR.lua
+Locales\jaJP.lua
+Locales\koKR.lua
+
+Core.lua
+Tip.lua
+Orbs.lua
+SpellRow.lua
+GearRow.lua
+XpBar.lua
+Buffs.lua
+Results.lua
+TargetFrame.lua
+Options.lua
+Diablo3UI.lua
