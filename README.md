@@ -27,6 +27,11 @@
 - **13 种语言** —— 中文（简 / 繁）、英、德、法、西、葡、俄、意、波兰、土、日、韩。
   默认跟随游戏语言，也可手动指定。
 
+后续功能有待继续完善。
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/58324a2f-1a30-488a-beaf-1747ba8d38ab" />
+
+
+
 ## 安装
 
 1. 把 `Diablo3UI` 文件夹放进 `<游戏目录>\Interface\AddOns\Diablo3UI`。
